@@ -4,15 +4,14 @@ Bu depo yalnızca uygulamanın **herkese açık sürüm bildirimlerini (`version
 
 > Uygulamanın kaynak kodları gizli (Private) depoda tutulmaktadır.
 
-## Güncel Sürüm: `v2.1.2` (2026-11-24)
+## Güncel Sürüm: `v2.1.3` (2026-11-28)
 
-- **İndirme:** [Son Sürümü İndir (v2.1.2)](https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.1.2)
+- **İndirme:** [Son Sürümü İndir (v2.1.3)](https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.1.3)
 - **Dosya Adı:** `Maas_Iade_Programi.exe`
 - **Dosya Boyutu:** `59.48 MB`
-- **SHA-256:** `3004911cc48f5fffc48573139170729e3531d2c33d07b186b2b0d91420514c2c`
+- **SHA-256:** `52b3a0baa14311a473c048c3fefcad322bf4785c3bc28f7fe27087803cab7972`
 
 ## Değişiklik Notları
 
-- MEB ve kurumsal ağlarda yaşanan SSL sertifika doğrulama hatası giderildi (Windows CryptoAPI / truststore ve ROOT+CA sertifika deposu desteği)
-- Python 3.13 katı X.509 doğrulamasının kurumsal SSL sertifikalarını reddetmesi sorunu çözüldü
-- Kurumsal özel CA dosyası (MAAS_IADE_CA_BUNDLE / SSL_CERT_FILE) ve ayrıntılı SSL hata bildirimi eklendi
+- LAN İstemci/Sunucu modunda Excel ve KBS Bordro ön izleme sırasında oluşan 'preview_file() unexpected keyword argument mode' hatası giderildi
+- ExcelImportService, LanServer ve LanClient ön izleme parametreleri geriye dönük uyumlu hale getirildi
