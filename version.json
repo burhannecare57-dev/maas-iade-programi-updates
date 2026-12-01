@@ -1,15 +1,18 @@
 {
   "app_name": "Maaş İade ve Borç Hesaplama Programı",
-  "version": "2.1.3",
-  "release_date": "2026-11-28",
+  "version": "2.1.4",
+  "release_date": "2026-12-02",
   "mandatory": false,
-  "download_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/download/v2.1.3/Maas_Iade_Programi.exe",
-  "release_page_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.1.3",
+  "download_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/download/v2.1.4/Maas_Iade_Programi.exe",
+  "release_page_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.1.4",
   "file_name": "Maas_Iade_Programi.exe",
-  "file_size": 62371728,
-  "sha256": "52b3a0baa14311a473c048c3fefcad322bf4785c3bc28f7fe27087803cab7972",
+  "file_size": 62503309,
+  "sha256": "fe702f611b59d1e4db74d38a14c06f7788dac4db3f77ad33cc3961f56c3721b4",
   "changelog": [
-    "LAN İstemci/Sunucu modunda Excel ve KBS Bordro ön izleme sırasında oluşan 'preview_file() unexpected keyword argument mode' hatası giderildi",
-    "ExcelImportService, LanServer ve LanClient ön izleme parametreleri geriye dönük uyumlu hale getirildi"
+    "Hesaplama İşlemleri 4 alt sekmeye ayrıldı: Maaş Hesabı, Ek Ders Hesabı, Tazminat Hesabı ve Eğitim Öğretime Hazırlık Ödeneği",
+    "Veri Yönetimi sayfasına 7. sekme olarak Katsayı Bilgileri (2026 dönem katsayıları, Excel şablon/içe aktarım ve LAN senkronizasyonu) eklendi",
+    "Ek Ders ve Tazminat sekmelerinde çoklu kalem seçimi, Dönem (Satır) x Kalem (Ödenen / Ödenmesi Gereken / Fark Sütunları) matris yapısı, toplu oran girişi ve Excel tarzı Tab/Enter gezintisi eklendi",
+    "Tüm yardımcı hesaplama sekmelerinde modern KPI kartları, açılır/kapanır Kayıtlı Geçmiş paneli, geçmişten doğrudan Excel/PDF raporu alma ve çift tıkla ekrana geri yükleme eklendi",
+    "Maaş Hesabı sayfasına renkli SGK/Kesinti açılır listeleri, Resmi EK-1 Raporu butonu ve tüm raporlarda oluşturulan dosyayı otomatik açma özelliği eklendi"
   ]
 }
