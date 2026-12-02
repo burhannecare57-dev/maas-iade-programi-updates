@@ -1,20 +1,17 @@
 {
   "app_name": "Maaş İade ve Borç Hesaplama Programı",
-  "version": "2.1.5",
+  "version": "2.1.6",
   "release_date": "2026-12-02",
   "mandatory": false,
-  "download_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/download/v2.1.5/Maas_Iade_Programi.exe",
-  "release_page_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.1.5",
+  "download_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/download/v2.1.6/Maas_Iade_Programi.exe",
+  "release_page_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.1.6",
   "file_name": "Maas_Iade_Programi.exe",
-  "file_size": 61869278,
-  "sha256": "193ff3a7f067d27c5514be2909746dd4419fa1489b149396be1c383598b41994",
+  "file_size": 61933550,
+  "sha256": "4efdba96a34f2eb2b6ab708b7b686d6abd3e33d0d29797e9e6410260e8762a42",
   "changelog": [
-    "Veri → Katsayı Bilgileri yalnızca Ocak (Ocak–Haziran) ve Temmuz (Temmuz–Aralık) yarıyıl dönemleri olarak sadeleştirildi; hesaplamalar döneme göre ilgili yarıyıl katsayısını otomatik kullanır (Şema v10)",
-    "Ek Ders, Tazminat ve Eğitim Öğretime Hazırlık sekmelerindeki yıl ve kıst gün kutularının Windows 11 görünümünde sıkışma/kesilme sorunu giderildi",
-    "Tazminat Hesabı sekmesinde Kaydet butonuna basıldığında kayıtların Kayıtlı Tazminat Hesaplamaları tablosuna anında yansıması sağlandı",
-    "Üst çubuğa onay penceresi soran Çıkış butonu eklendi; pencere çarpı (X) tuşuna basıldığında uygulama görev çubuğuna simge durumuna küçültülür",
-    "Resmi EK-1 Excel ve PDF raporlarında uzun Harcama Birimi (okul/kurum) adlarının Harcama Birimi VKN sütununa taşması düzeltildi",
-    "Maaş harici (Ek Ders, Tazminat, Eğitim Öğretime Hazırlık) raporlarda Harcama Yetkilisi kaldırılarak yalnızca Düzenleyen ve Şube Müdürü imza sütunları bırakıldı",
-    "Otomatik güncelleme sonrası oluşan PyInstaller _MEI python313.dll LoadLibrary hatası giderildi ve vcruntime140 DLL dosyaları pakete dahil edildi"
+    "Hesaplama İşlemleri sayfasına 5. alt sekme olarak Faiz Hesabı (3095 Sayılı Kanuni Faiz) eklendi: 1984–2026 tüm 11 resmi dönem (%9 → %24 → %31), çoklu taksit tablosu, şeffaf dönem kırılımı ve kalıcı Yasal Faiz Oranları yönetim penceresi (Şema v11)",
+    "Faiz Hesabı için 2 sekmeli kurumsal Excel raporu (Hesaplama Raporu + Yasal Faiz Oranları), A4 yatay PDF raporu (2'li imza bloğu), Kayıtlı Geçmiş ve Borç Dosya Takip aktarımı eklendi",
+    "Uygulamadaki tüm 7 ana sayfa ve 15 alt sekmenin (23 konu) form, tablo, sütun ve butonlarını detaylı açıklayan aranabilir Sayfa Bazlı Yardım Merkezi oluşturuldu",
+    "Herhangi bir sayfa veya alt sekmedeyken F1 tuşuyla ya da üst Yardım menüsünden (Bu Sayfa İçin Yardım / Sayfa Bazlı Kullanım Kılavuzu) doğrudan aktif ekranın yardımına erişim eklendi"
   ]
 }
