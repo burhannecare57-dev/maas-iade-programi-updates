@@ -1,18 +1,20 @@
 {
   "app_name": "Maaş İade ve Borç Hesaplama Programı",
-  "version": "2.1.4",
+  "version": "2.1.5",
   "release_date": "2026-12-02",
   "mandatory": false,
-  "download_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/download/v2.1.4/Maas_Iade_Programi.exe",
-  "release_page_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.1.4",
+  "download_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/download/v2.1.5/Maas_Iade_Programi.exe",
+  "release_page_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.1.5",
   "file_name": "Maas_Iade_Programi.exe",
-  "file_size": 62503309,
-  "sha256": "fe702f611b59d1e4db74d38a14c06f7788dac4db3f77ad33cc3961f56c3721b4",
+  "file_size": 61869278,
+  "sha256": "193ff3a7f067d27c5514be2909746dd4419fa1489b149396be1c383598b41994",
   "changelog": [
-    "Hesaplama İşlemleri 4 alt sekmeye ayrıldı: Maaş Hesabı, Ek Ders Hesabı, Tazminat Hesabı ve Eğitim Öğretime Hazırlık Ödeneği",
-    "Veri Yönetimi sayfasına 7. sekme olarak Katsayı Bilgileri (2026 dönem katsayıları, Excel şablon/içe aktarım ve LAN senkronizasyonu) eklendi",
-    "Ek Ders ve Tazminat sekmelerinde çoklu kalem seçimi, Dönem (Satır) x Kalem (Ödenen / Ödenmesi Gereken / Fark Sütunları) matris yapısı, toplu oran girişi ve Excel tarzı Tab/Enter gezintisi eklendi",
-    "Tüm yardımcı hesaplama sekmelerinde modern KPI kartları, açılır/kapanır Kayıtlı Geçmiş paneli, geçmişten doğrudan Excel/PDF raporu alma ve çift tıkla ekrana geri yükleme eklendi",
-    "Maaş Hesabı sayfasına renkli SGK/Kesinti açılır listeleri, Resmi EK-1 Raporu butonu ve tüm raporlarda oluşturulan dosyayı otomatik açma özelliği eklendi"
+    "Veri → Katsayı Bilgileri yalnızca Ocak (Ocak–Haziran) ve Temmuz (Temmuz–Aralık) yarıyıl dönemleri olarak sadeleştirildi; hesaplamalar döneme göre ilgili yarıyıl katsayısını otomatik kullanır (Şema v10)",
+    "Ek Ders, Tazminat ve Eğitim Öğretime Hazırlık sekmelerindeki yıl ve kıst gün kutularının Windows 11 görünümünde sıkışma/kesilme sorunu giderildi",
+    "Tazminat Hesabı sekmesinde Kaydet butonuna basıldığında kayıtların Kayıtlı Tazminat Hesaplamaları tablosuna anında yansıması sağlandı",
+    "Üst çubuğa onay penceresi soran Çıkış butonu eklendi; pencere çarpı (X) tuşuna basıldığında uygulama görev çubuğuna simge durumuna küçültülür",
+    "Resmi EK-1 Excel ve PDF raporlarında uzun Harcama Birimi (okul/kurum) adlarının Harcama Birimi VKN sütununa taşması düzeltildi",
+    "Maaş harici (Ek Ders, Tazminat, Eğitim Öğretime Hazırlık) raporlarda Harcama Yetkilisi kaldırılarak yalnızca Düzenleyen ve Şube Müdürü imza sütunları bırakıldı",
+    "Otomatik güncelleme sonrası oluşan PyInstaller _MEI python313.dll LoadLibrary hatası giderildi ve vcruntime140 DLL dosyaları pakete dahil edildi"
   ]
 }
