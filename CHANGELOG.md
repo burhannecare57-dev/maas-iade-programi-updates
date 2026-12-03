@@ -1,5 +1,28 @@
 # Sürüm Geçmişi (Changelog)
 
+## v2.1.7 (2026-12-03)
+
+- Ek Ders Hesabı, Tazminat Hesabı ve Eğitim Öğretime Hazırlık Ödeneği sekmelerine Fazla Ödeme (Kişi Borcu) / Eksik Ödeme (Fark Ödeme) seçimi eklendi; Eksik Ödeme modunda fark pozitif hesaplanır
+- 657 DMK m.152/III uyarınca Rapor Kesintisi sekmesi eklendi (Şema v12): personel seçildiğinde Ad Soyad, T.C.K.N. ve Ünvan tabloya otomatik aktarılır; 12 sütunlu kurumsal Excel/PDF cetveli üretir
+- Tüm modüllerdeki Excel ve PDF raporları program dizinindeki `Raporlar` klasörüne otomatik kaydedilip açılacak şekilde güncellendi
+- Rapor Kesintisi (5. sekme) ve Faiz Hesabı (6. sekme) sıralaması ile tüm hesaplama sekmelerindeki üst bilgilendirme şeritleri ve form düzeni hizalandı
+
+- **SHA-256:** `9b9728ed3b881fac6243be7557dfabb7abe45bead2f6e8517b01fcd450ae318c`
+
+## v2.1.6 (2026-12-02)
+
+- Faiz Hesabı (3095 Sayılı Kanuni Faiz) alt sekmesi, 1984–2026 11 resmi faiz dönemi (%9 → %24 → %31), Yasal Faiz Oranları yönetim penceresi ve 2 sekmeli Excel / A4 yatay PDF raporları eklendi (Şema v11)
+- 7 ana sayfa ve 15 alt sekmenin tamamını kapsayan, F1 kısayollu aranabilir Sayfa Bazlı Yardım Merkezi eklendi
+
+- **SHA-256:** `4efdba96a34f2eb2b6ab708b7b686d6abd3e33d0d29797e9e6410260e8762a42`
+
+## v2.1.5 (2026-12-02)
+
+- PyInstaller tek dosya EXE otomatik güncelleme sonrası `_MEI...\python313.dll` yükleme hatası giderildi
+- Windows 11 QSpinBox yıl seçimi görünürlüğü, Ocak/Temmuz yarıyıl katsayı sadeleştirmesi (Şema v10), Çıkış onay butonu, EK-1 uzun birim adı sarmalaması ve 2'li imza bloğu iyileştirmeleri yapıldı
+
+- **SHA-256:** `193ff3a7f067d27c5514be2909746dd4419fa1489b149396be1c383598b41994`
+
 ## v2.1.4 (2026-12-02)
 
 - Hesaplama İşlemleri 4 alt sekmeye ayrıldı: Maaş Hesabı, Ek Ders Hesabı, Tazminat Hesabı ve Eğitim Öğretime Hazırlık Ödeneği
