@@ -1,17 +1,17 @@
 {
   "app_name": "Maaş İade ve Borç Hesaplama Programı",
-  "version": "2.1.7",
-  "release_date": "2026-12-03",
+  "version": "2.1.8",
+  "release_date": "2026-12-07",
   "mandatory": false,
-  "download_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/download/v2.1.7/Maas_Iade_Programi.exe",
-  "release_page_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.1.7",
+  "download_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/download/v2.1.8/Maas_Iade_Programi.exe",
+  "release_page_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.1.8",
   "file_name": "Maas_Iade_Programi.exe",
-  "file_size": 61958230,
-  "sha256": "9b9728ed3b881fac6243be7557dfabb7abe45bead2f6e8517b01fcd450ae318c",
+  "file_size": 61987454,
+  "sha256": "10da61fa4c024ca0892b9215a44f56d965348e927c3d0d08502e4b3380365131",
   "changelog": [
-    "Ek Ders Hesabı, Tazminat Hesabı ve Eğitim Öğretime Hazırlık Ödeneği sekmelerine Fazla Ödeme (Kişi Borcu) / Eksik Ödeme (Fark Ödeme) seçimi eklendi; Eksik Ödeme modunda fark pozitif (Ödenmesi Gereken − Ödenen) hesaplanır, KPI kartları ve Excel/PDF rapor başlıkları otomatik uyarlanır",
-    "657 DMK m.152/III uyarınca 7 günü aşan tek hekim raporları için %25 Özel Hizmet Tazminatı ve Yan Ödeme kesintisi hesaplayan Rapor Kesintisi sekmesi eklendi (Şema v12): personel seçildiğinde Ad Soyad, T.C.K.N. ve Ünvan tabloya otomatik aktarılır; 12 sütunlu kurumsal Excel/PDF cetveli üretir",
-    "Tüm modüllerdeki Excel ve PDF raporları kayıt penceresi sormadan program dizinindeki 'Raporlar' klasörüne benzersiz dosya adıyla otomatik kaydedilir ve açılır",
-    "Hesaplama İşlemleri sekme sırası (5. Rapor Kesintisi, 6. Faiz Hesabı), tüm hesaplama sekmelerindeki üst bilgilendirme şeritleri ve Rapor Kesintisi form satır düzeni diğer sekmelerle tam uyumlu hale getirildi"
+    "Veri → Katsayı Bilgileri sekmesine Aile Yardımı Göstergesi (2.273), Çocuk Yardımı Göstergesi (0-6 yaş: 500) ve Çocuk Yardımı Göstergesi (6-18 yaş: 250) sütunları ile onaylı Seçilileri Sil butonu eklendi (Şema v13); 7 sütunlu Excel şablonu ve LAN senkronizasyonu uyumlu hale getirildi",
+    "Hesaplama İşlemleri sayfasına 6. alt sekme olarak Aile Yardımı Hesabı (657 DMK m.202–206) eklendi (Faiz Hesabı 7. sekme): dönem bazlı Eş ve 0-6/6-18 yaş Çocuk Yardımı hesabı, Fazla/Eksik Ödeme modu, Kayıtlı Geçmiş ve Borç Dosya Takip aktarımı",
+    "Aile Yardımı Hesabı için 2 katmanlı birleştirilmiş başlıklı (Eş Yardımı / Çocuk Yardımı), resmi açıklama + yazıyla tutar paragraflı ve 2'li imza bloklu Excel/PDF raporları eklendi (otomatik Raporlar klasörüne kayıt)",
+    "Veri sayfası Onaylayanlar ve Katsayı Bilgileri sekmelerindeki satır seçim hatası (_toggle_row_check) ile tüm tablo modellerindeki Qt.CheckState.Unchecked tik kaldırma hatası giderildi"
   ]
 }

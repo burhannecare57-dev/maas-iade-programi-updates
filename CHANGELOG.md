@@ -1,5 +1,13 @@
 # Sürüm Geçmişi (Changelog)
 
+## v2.1.8 (2026-12-07)
+
+- Veri → Katsayı Bilgileri sekmesine Aile Yardımı Göstergesi (2.273), Çocuk Yardımı Göstergesi (0-6 yaş: 500) ve Çocuk Yardımı Göstergesi (6-18 yaş: 250) sütunları ile onaylı **Seçilileri Sil** butonu eklendi (Şema v13)
+- Hesaplama İşlemleri sayfasına 6. alt sekme olarak **Aile Yardımı Hesabı** (657 DMK m.202–206) eklendi (`Faiz Hesabı` 7. sekme); 2 katmanlı başlıklı, resmi açıklama + yazıyla tutar paragraflı ve 2'li imza bloklu Excel/PDF raporları eklendi
+- Onaylayanlar ve Katsayı Bilgileri sekmelerindeki satır seçim hatası (`_toggle_row_check`) ile tüm tablo modellerindeki `Qt.CheckState.Unchecked` seçim kaldırma hatası giderildi
+
+- **SHA-256:** `10da61fa4c024ca0892b9215a44f56d965348e927c3d0d08502e4b3380365131`
+
 ## v2.1.7 (2026-12-03)
 
 - Ek Ders Hesabı, Tazminat Hesabı ve Eğitim Öğretime Hazırlık Ödeneği sekmelerine Fazla Ödeme (Kişi Borcu) / Eksik Ödeme (Fark Ödeme) seçimi eklendi; Eksik Ödeme modunda fark pozitif hesaplanır
