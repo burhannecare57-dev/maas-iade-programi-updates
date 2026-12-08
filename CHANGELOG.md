@@ -1,5 +1,17 @@
 # Sürüm Geçmişi (Changelog)
 
+## v2.1.9 (2026-12-08)
+
+- Hesaplama İşlemleri sayfasına 7. sekme olarak Toplu Sözleşme İkramiyesi Bordrosu (375 KHK Ek 4. Madde, Şema v14) eklendi: gösterge (353,5), otomatik DV matrahı (Gelir − SGK Devlet/Sosyal Yardım), %0,5 sendika kesintisi, %0,759 damga vergisi, Eksik/Fazla ödeme modu, Kayıtlı Geçmiş ve Excel/PDF bordro çıktısı
+- Maaş Kişi Borcu Cetveli (EK-1) Bölüm IV ile Bölüm V arasına yan yana Ödenen Gelir Toplamı (I + II Devlet/İşveren), Ödenen Kesinti Toplamı (II + III) ve Ödenen Net Ödeme Toplamı alt toplamları eklendi (ekran, Excel ve PDF)
+- Tazminat Hesabı sekmesine satır bazlı Gün / Kıst sütunu ile + Ay / Satır Ekle ve Satır Sil butonları eklendi: tek dönem kıst seçildikten sonra ilk ayın kıstı korunarak altına farklı aylar eklenebilir
+- Rapor Kesintisi sekmesinde Derece / Kademe girildiğinde ÖHT Oranı otomatik doldurulur (1–2: 120,56 | 3–4: 115,56 | 5–15: 105,56)
+- Yardımcı hesaplama sekmelerinde aynı kişi ve aynı dönem için tekrar Kaydet dediğinde mükerrer kayıt yerine mevcut kayıt güncellenir (upsert), farklı dönemlerde yeni kayıt oluşturulur
+- Ek Ders ve tüm yardımcı hesaplama sekmelerinde Türkçe harf duyarsız ve içerir tabanlı birim/personel filtreleme düzeltildi; tüm sayfalardaki tablolarda sütun genişlikleri düzenlenebilir (Interactive) hale getirildi
+- Üst araç çubuğuna Yedekten Geri Yükle ve Raporlama → Yedekleme sekmesine Seçili Yedeği Geri Yükle butonları eklendi; Bordro Excel Veri Aktar önizleme ve eksik alan tamamlama formlarında Adı Soyadı ve T.C. Kimlik Numarası görünür hale getirildi
+
+- **SHA-256:** `3e1d649f908c3e26b7948d4dbca38611714755e86f69c357e258833addbfa40d`
+
 ## v2.1.8 (2026-12-07)
 
 - Veri → Katsayı Bilgileri sekmesine Aile Yardımı Göstergesi (2.273), Çocuk Yardımı Göstergesi (0-6 yaş: 500) ve Çocuk Yardımı Göstergesi (6-18 yaş: 250) sütunları ile onaylı **Seçilileri Sil** butonu eklendi (Şema v13)
