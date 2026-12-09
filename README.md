@@ -4,19 +4,15 @@ Bu depo yalnızca uygulamanın **herkese açık sürüm bildirimlerini (`version
 
 > Uygulamanın kaynak kodları gizli (Private) depoda tutulmaktadır.
 
-## Güncel Sürüm: `v2.1.9` (2026-12-08)
+## Güncel Sürüm: `v2.1.10` (2026-12-09)
 
-- **İndirme:** [Son Sürümü İndir (v2.1.9)](https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.1.9)
+- **İndirme:** [Son Sürümü İndir (v2.1.10)](https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.1.10)
 - **Dosya Adı:** `Maas_Iade_Programi.exe`
-- **Dosya Boyutu:** `59.16 MB`
-- **SHA-256:** `3e1d649f908c3e26b7948d4dbca38611714755e86f69c357e258833addbfa40d`
+- **Dosya Boyutu:** `62.86 MB`
+- **SHA-256:** `e2eeeb7297d1133d1aa8a40eb640f09abc2bac9f488a8ee893b6cd539a4aafc3`
 
 ## Değişiklik Notları
 
-- Hesaplama İşlemleri sayfasına 7. sekme olarak Toplu Sözleşme İkramiyesi Bordrosu (375 KHK Ek 4. Madde, Şema v14) eklendi: gösterge (353,5), otomatik DV matrahı (Gelir − SGK Devlet/Sosyal Yardım), %0,5 sendika kesintisi, %0,759 damga vergisi, Eksik/Fazla ödeme modu, Kayıtlı Geçmiş ve Excel/PDF bordro çıktısı
-- Maaş Kişi Borcu Cetveli (EK-1) Bölüm IV ile Bölüm V arasına yan yana Ödenen Gelir Toplamı (I + II Devlet/İşveren), Ödenen Kesinti Toplamı (II + III) ve Ödenen Net Ödeme Toplamı alt toplamları eklendi (ekran, Excel ve PDF)
-- Tazminat Hesabı sekmesine satır bazlı Gün / Kıst sütunu ile + Ay / Satır Ekle ve Satır Sil butonları eklendi: tek dönem kıst seçildikten sonra ilk ayın kıstı korunarak altına farklı aylar eklenebilir
-- Rapor Kesintisi sekmesinde Derece / Kademe girildiğinde ÖHT Oranı otomatik doldurulur (1–2: 120,56 | 3–4: 115,56 | 5–15: 105,56)
-- Yardımcı hesaplama sekmelerinde aynı kişi ve aynı dönem için tekrar Kaydet dediğinde mükerrer kayıt yerine mevcut kayıt güncellenir (upsert), farklı dönemlerde yeni kayıt oluşturulur
-- Ek Ders ve tüm yardımcı hesaplama sekmelerinde Türkçe harf duyarsız ve içerir tabanlı birim/personel filtreleme düzeltildi; tüm sayfalardaki tablolarda sütun genişlikleri düzenlenebilir (Interactive) hale getirildi
-- Üst araç çubuğuna Yedekten Geri Yükle ve Raporlama → Yedekleme sekmesine Seçili Yedeği Geri Yükle butonları eklendi; Bordro Excel Veri Aktar önizleme ve eksik alan tamamlama formlarında Adı Soyadı ve T.C. Kimlik Numarası görünür hale getirildi
+- Hesaplama İşlemleri altındaki tüm yardımcı hesaplama sekmelerinde (Ek Ders, Tazminat, Eğitim Öğretime Hazırlık, Rapor Kesintisi, Aile Yardımı, Toplu Sözleşme, Faiz) yeni kişi girişi için satırlar, sütunlar ve personel bilgilerini tek tıkla silen Temizle butonu eklendi
+- Veri sayfasına 8. sekme olarak Çalışma Tipleri sekmesi eklendi (Şema v15): 22 Ek Ders çalışma tipi ve öğrenim durumuna göre oranları (Veri Tipi Kodu, Veri Tipi, Lisans Oran, Yüksek Lisans Oran, Doktora Oran) başlangıç verisi, Excel yükleme/şablon ve LAN senkronizasyonu ile entegre edildi
+- Ek Ders Hesabı sekmesi öğrenim durumuna göre hesaplama oranlarını doğrudan Veri → Çalışma Tipleri sekmesinden dinamik alacak şekilde güncellendi (oran düzenlemeleri ve yeni çalışma tipleri hesaplamaya anında yansır)

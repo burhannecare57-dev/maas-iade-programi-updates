@@ -1,5 +1,13 @@
 # Sürüm Geçmişi (Changelog)
 
+## v2.1.10 (2026-12-09)
+
+- Hesaplama İşlemleri altındaki tüm yardımcı hesaplama sekmelerinde (Ek Ders, Tazminat, Eğitim Öğretime Hazırlık, Rapor Kesintisi, Aile Yardımı, Toplu Sözleşme, Faiz) yeni kişi girişi için satırlar, sütunlar ve personel bilgilerini tek tıkla silen Temizle butonu eklendi
+- Veri sayfasına 8. sekme olarak Çalışma Tipleri sekmesi eklendi (Şema v15): 22 Ek Ders çalışma tipi ve öğrenim durumuna göre oranları (Veri Tipi Kodu, Veri Tipi, Lisans Oran, Yüksek Lisans Oran, Doktora Oran) başlangıç verisi, Excel yükleme/şablon ve LAN senkronizasyonu ile entegre edildi
+- Ek Ders Hesabı sekmesi öğrenim durumuna göre hesaplama oranlarını doğrudan Veri → Çalışma Tipleri sekmesinden dinamik alacak şekilde güncellendi (oran düzenlemeleri ve yeni çalışma tipleri hesaplamaya anında yansır)
+
+- **SHA-256:** `e2eeeb7297d1133d1aa8a40eb640f09abc2bac9f488a8ee893b6cd539a4aafc3`
+
 ## v2.1.9 (2026-12-08)
 
 - Hesaplama İşlemleri sayfasına 7. sekme olarak Toplu Sözleşme İkramiyesi Bordrosu (375 KHK Ek 4. Madde, Şema v14) eklendi: gösterge (353,5), otomatik DV matrahı (Gelir − SGK Devlet/Sosyal Yardım), %0,5 sendika kesintisi, %0,759 damga vergisi, Eksik/Fazla ödeme modu, Kayıtlı Geçmiş ve Excel/PDF bordro çıktısı
