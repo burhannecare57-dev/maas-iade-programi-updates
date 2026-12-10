@@ -4,15 +4,15 @@ Bu depo yalnızca uygulamanın **herkese açık sürüm bildirimlerini (`version
 
 > Uygulamanın kaynak kodları gizli (Private) depoda tutulmaktadır.
 
-## Güncel Sürüm: `v2.1.10` (2026-12-09)
+## Güncel Sürüm: `v2.2.1` (2026-12-10)
 
-- **İndirme:** [Son Sürümü İndir (v2.1.10)](https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.1.10)
+- **İndirme:** [Son Sürümü İndir (v2.2.1)](https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.2.1)
 - **Dosya Adı:** `Maas_Iade_Programi.exe`
-- **Dosya Boyutu:** `62.86 MB`
-- **SHA-256:** `e2eeeb7297d1133d1aa8a40eb640f09abc2bac9f488a8ee893b6cd539a4aafc3`
+- **Dosya Boyutu:** `62.88 MB`
+- **SHA-256:** `f8ecc91f735a5a160842d3835fe8b38226b62c96e0f3cd723316bbaac1a23e2e`
 
 ## Değişiklik Notları
 
-- Hesaplama İşlemleri altındaki tüm yardımcı hesaplama sekmelerinde (Ek Ders, Tazminat, Eğitim Öğretime Hazırlık, Rapor Kesintisi, Aile Yardımı, Toplu Sözleşme, Faiz) yeni kişi girişi için satırlar, sütunlar ve personel bilgilerini tek tıkla silen Temizle butonu eklendi
-- Veri sayfasına 8. sekme olarak Çalışma Tipleri sekmesi eklendi (Şema v15): 22 Ek Ders çalışma tipi ve öğrenim durumuna göre oranları (Veri Tipi Kodu, Veri Tipi, Lisans Oran, Yüksek Lisans Oran, Doktora Oran) başlangıç verisi, Excel yükleme/şablon ve LAN senkronizasyonu ile entegre edildi
-- Ek Ders Hesabı sekmesi öğrenim durumuna göre hesaplama oranlarını doğrudan Veri → Çalışma Tipleri sekmesinden dinamik alacak şekilde güncellendi (oran düzenlemeleri ve yeni çalışma tipleri hesaplamaya anında yansır)
+- Ek Ders, Tazminat, Eğitim Öğretime Hazırlık Ödeneği, Rapor Kesintisi ve Aile Yardımı sekmelerine 'Faiz Hesaplansın' seçim kutusu eklendi: işaretlendiğinde ana tablonun Net Borç (TL) sütununun hemen devamına (ilgili ayın 5. günü -> güncel tarih, ana para = net borç) 6 yasal faiz sütunu ve Excel/PDF çıktıları tek bütünleşik tablo olarak eklenir
+- Tazminat Hesabı sekmesine yalnızca Ek Gösterge Oranı ve Yan Ödeme kalemlerinin brüt tutarı üzerinden seçili dilimde (%15–%40) kesinti yapan Gelir Vergisi (GV) seçim kutusu ve tablo/rapor sütunu eklendi
+- Tazminat Hesabı araç çubuğu sadeleştirildi (+ Ay/Satır Ekle, Satır Sil, Tümüne Yay ve Sütun Sil butonları kaldırıldı)

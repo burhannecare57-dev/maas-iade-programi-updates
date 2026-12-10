@@ -1,5 +1,13 @@
 # Sürüm Geçmişi (Changelog)
 
+## v2.2.1 (2026-12-10)
+
+- Ek Ders, Tazminat, Eğitim Öğretime Hazırlık Ödeneği, Rapor Kesintisi ve Aile Yardımı sekmelerine 'Faiz Hesaplansın' seçim kutusu eklendi: işaretlendiğinde ana tablonun Net Borç (TL) sütununun hemen devamına (ilgili ayın 5. günü -> güncel tarih, ana para = net borç) 6 yasal faiz sütunu ve Excel/PDF çıktıları tek bütünleşik tablo olarak eklenir
+- Tazminat Hesabı sekmesine yalnızca Ek Gösterge Oranı ve Yan Ödeme kalemlerinin brüt tutarı üzerinden seçili dilimde (%15–%40) kesinti yapan Gelir Vergisi (GV) seçim kutusu ve tablo/rapor sütunu eklendi
+- Tazminat Hesabı araç çubuğu sadeleştirildi (+ Ay/Satır Ekle, Satır Sil, Tümüne Yay ve Sütun Sil butonları kaldırıldı)
+
+- **SHA-256:** `f8ecc91f735a5a160842d3835fe8b38226b62c96e0f3cd723316bbaac1a23e2e`
+
 ## v2.1.10 (2026-12-09)
 
 - Hesaplama İşlemleri altındaki tüm yardımcı hesaplama sekmelerinde (Ek Ders, Tazminat, Eğitim Öğretime Hazırlık, Rapor Kesintisi, Aile Yardımı, Toplu Sözleşme, Faiz) yeni kişi girişi için satırlar, sütunlar ve personel bilgilerini tek tıkla silen Temizle butonu eklendi
