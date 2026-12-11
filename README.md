@@ -4,15 +4,16 @@ Bu depo yalnızca uygulamanın **herkese açık sürüm bildirimlerini (`version
 
 > Uygulamanın kaynak kodları gizli (Private) depoda tutulmaktadır.
 
-## Güncel Sürüm: `v2.2.1` (2026-12-10)
+## Güncel Sürüm: `v2.2.2` (2026-12-11)
 
-- **İndirme:** [Son Sürümü İndir (v2.2.1)](https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.2.1)
+- **İndirme:** [Son Sürümü İndir (v2.2.2)](https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.2.2)
 - **Dosya Adı:** `Maas_Iade_Programi.exe`
-- **Dosya Boyutu:** `62.88 MB`
-- **SHA-256:** `f8ecc91f735a5a160842d3835fe8b38226b62c96e0f3cd723316bbaac1a23e2e`
+- **Dosya Boyutu:** `62.89 MB`
+- **SHA-256:** `b341ce3fe868b928d622b118e598f3b8a4619f38042cf7e6592dfdb630cc5d1d`
 
 ## Değişiklik Notları
 
-- Ek Ders, Tazminat, Eğitim Öğretime Hazırlık Ödeneği, Rapor Kesintisi ve Aile Yardımı sekmelerine 'Faiz Hesaplansın' seçim kutusu eklendi: işaretlendiğinde ana tablonun Net Borç (TL) sütununun hemen devamına (ilgili ayın 5. günü -> güncel tarih, ana para = net borç) 6 yasal faiz sütunu ve Excel/PDF çıktıları tek bütünleşik tablo olarak eklenir
-- Tazminat Hesabı sekmesine yalnızca Ek Gösterge Oranı ve Yan Ödeme kalemlerinin brüt tutarı üzerinden seçili dilimde (%15–%40) kesinti yapan Gelir Vergisi (GV) seçim kutusu ve tablo/rapor sütunu eklendi
-- Tazminat Hesabı araç çubuğu sadeleştirildi (+ Ay/Satır Ekle, Satır Sil, Tümüne Yay ve Sütun Sil butonları kaldırıldı)
+- Ek Ders ve Tazminat hesaplamalarına ay bazlı Gelir Vergisi (GV) dilimi (%0–%40) seçimi eklendi; her ay kendi vergi dilimiyle hesaplanır, kaydedilir, geri yüklenir ve Excel/PDF raporlarında 'GV %' sütunu olarak yer alır
+- PDF raporlarında üstteki personel, birim ve dönem kimlik bilgileri Excel raporunda olduğu gibi sola yaslı düzenli tablo bloğu hâline getirildi
+- Excel raporlarında Personel Adı Soyadı ve Harcama / Görev Birimi hücreleri sola yaslı ve metni kaydır (wrap_text) ile birden çok sütunda birleştirildi; uzun birim adları için satır yüksekliği dinamik ayarlandı ve sağdaki T.C. Kimlik No / Dönem bloklarıyla arasına en az 2 boş hücre bırakıldı
+- Uygulamadaki tüm tablo sütun başlıklarına sütun genişliği değiştikçe kelimeler arası boşluklardan canlı metin kaydırma (WordWrap) ve otomatik başlık yüksekliği eklendi

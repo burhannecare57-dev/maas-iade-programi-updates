@@ -1,5 +1,14 @@
 # Sürüm Geçmişi (Changelog)
 
+## v2.2.2 (2026-12-11)
+
+- Ek Ders ve Tazminat hesaplamalarına ay bazlı Gelir Vergisi (GV) dilimi (%0–%40) seçimi eklendi; her ay kendi vergi dilimiyle hesaplanır, kaydedilir, geri yüklenir ve Excel/PDF raporlarında 'GV %' sütunu olarak yer alır
+- PDF raporlarında üstteki personel, birim ve dönem kimlik bilgileri Excel raporunda olduğu gibi sola yaslı düzenli tablo bloğu hâline getirildi
+- Excel raporlarında Personel Adı Soyadı ve Harcama / Görev Birimi hücreleri sola yaslı ve metni kaydır (wrap_text) ile birden çok sütunda birleştirildi; uzun birim adları için satır yüksekliği dinamik ayarlandı ve sağdaki T.C. Kimlik No / Dönem bloklarıyla arasına en az 2 boş hücre bırakıldı
+- Uygulamadaki tüm tablo sütun başlıklarına sütun genişliği değiştikçe kelimeler arası boşluklardan canlı metin kaydırma (WordWrap) ve otomatik başlık yüksekliği eklendi
+
+- **SHA-256:** `b341ce3fe868b928d622b118e598f3b8a4619f38042cf7e6592dfdb630cc5d1d`
+
 ## v2.2.1 (2026-12-10)
 
 - Ek Ders, Tazminat, Eğitim Öğretime Hazırlık Ödeneği, Rapor Kesintisi ve Aile Yardımı sekmelerine 'Faiz Hesaplansın' seçim kutusu eklendi: işaretlendiğinde ana tablonun Net Borç (TL) sütununun hemen devamına (ilgili ayın 5. günü -> güncel tarih, ana para = net borç) 6 yasal faiz sütunu ve Excel/PDF çıktıları tek bütünleşik tablo olarak eklenir
