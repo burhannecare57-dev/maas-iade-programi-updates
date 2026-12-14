@@ -1,5 +1,12 @@
 # Sürüm Geçmişi (Changelog)
 
+## v2.2.3 (2026-12-14)
+
+- Aile Yardımı Hesabı ve diğer yardımcı hesaplama sekmelerinden geçmiş yıl başlangıçlı dönemler 'Takip'e Aktar' edildiğinde kaydın aktif çalışma yılı filtresi nedeniyle gizlenmesi düzeltildi; aktarılan kayıtlar Borç Dosya Takip sayfasında anında görünür
+- Borç Dosya Takip sayfasında fare/klavye ile seçilen (checkbox işaretsiz veya çoklu seçili) satırlar ile henüz kaydedilmemiş yeni satırların 'Seçilileri Sil' butonunda algılanmaması düzeltildi; üst seçim sayacı anlık güncellenir
+
+- **SHA-256:** `7900034e45fdbd1233ffaafdd6f2e15142b2182e00e6d76dcd01cf2accfbbf17`
+
 ## v2.2.2 (2026-12-11)
 
 - Ek Ders ve Tazminat hesaplamalarına ay bazlı Gelir Vergisi (GV) dilimi (%0–%40) seçimi eklendi; her ay kendi vergi dilimiyle hesaplanır, kaydedilir, geri yüklenir ve Excel/PDF raporlarında 'GV %' sütunu olarak yer alır

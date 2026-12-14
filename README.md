@@ -4,16 +4,14 @@ Bu depo yalnızca uygulamanın **herkese açık sürüm bildirimlerini (`version
 
 > Uygulamanın kaynak kodları gizli (Private) depoda tutulmaktadır.
 
-## Güncel Sürüm: `v2.2.2` (2026-12-11)
+## Güncel Sürüm: `v2.2.3` (2026-12-14)
 
-- **İndirme:** [Son Sürümü İndir (v2.2.2)](https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.2.2)
+- **İndirme:** [Son Sürümü İndir (v2.2.3)](https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.2.3)
 - **Dosya Adı:** `Maas_Iade_Programi.exe`
 - **Dosya Boyutu:** `62.89 MB`
-- **SHA-256:** `b341ce3fe868b928d622b118e598f3b8a4619f38042cf7e6592dfdb630cc5d1d`
+- **SHA-256:** `7900034e45fdbd1233ffaafdd6f2e15142b2182e00e6d76dcd01cf2accfbbf17`
 
 ## Değişiklik Notları
 
-- Ek Ders ve Tazminat hesaplamalarına ay bazlı Gelir Vergisi (GV) dilimi (%0–%40) seçimi eklendi; her ay kendi vergi dilimiyle hesaplanır, kaydedilir, geri yüklenir ve Excel/PDF raporlarında 'GV %' sütunu olarak yer alır
-- PDF raporlarında üstteki personel, birim ve dönem kimlik bilgileri Excel raporunda olduğu gibi sola yaslı düzenli tablo bloğu hâline getirildi
-- Excel raporlarında Personel Adı Soyadı ve Harcama / Görev Birimi hücreleri sola yaslı ve metni kaydır (wrap_text) ile birden çok sütunda birleştirildi; uzun birim adları için satır yüksekliği dinamik ayarlandı ve sağdaki T.C. Kimlik No / Dönem bloklarıyla arasına en az 2 boş hücre bırakıldı
-- Uygulamadaki tüm tablo sütun başlıklarına sütun genişliği değiştikçe kelimeler arası boşluklardan canlı metin kaydırma (WordWrap) ve otomatik başlık yüksekliği eklendi
+- Aile Yardımı Hesabı ve diğer yardımcı hesaplama sekmelerinden geçmiş yıl başlangıçlı dönemler 'Takip'e Aktar' edildiğinde kaydın aktif çalışma yılı filtresi nedeniyle gizlenmesi düzeltildi; aktarılan kayıtlar Borç Dosya Takip sayfasında anında görünür
+- Borç Dosya Takip sayfasında fare/klavye ile seçilen (checkbox işaretsiz veya çoklu seçili) satırlar ile henüz kaydedilmemiş yeni satırların 'Seçilileri Sil' butonunda algılanmaması düzeltildi; üst seçim sayacı anlık güncellenir
