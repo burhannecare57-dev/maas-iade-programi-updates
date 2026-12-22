@@ -4,16 +4,18 @@ Bu depo yalnızca uygulamanın **herkese açık sürüm bildirimlerini (`version
 
 > Uygulamanın kaynak kodları gizli (Private) depoda tutulmaktadır.
 
-## Güncel Sürüm: `v2.2.6` (2026-12-22)
+## Güncel Sürüm: `v2.2.7` (2026-12-22)
 
-- **İndirme:** [Son Sürümü İndir (v2.2.6)](https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.2.6)
+- **İndirme:** [Son Sürümü İndir (v2.2.7)](https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.2.7)
 - **Dosya Adı:** `Maas_Iade_Programi.exe`
-- **Dosya Boyutu:** `62.91 MB`
-- **SHA-256:** `f59024f1b7992911814109af72f69a99075e96332c9d9a0a7361df7a6e0087d2`
+- **Dosya Boyutu:** `62.93 MB`
+- **SHA-256:** `4dc4865954a268be6861c7451cd977dd86073782ad4867a6affa38311d09bc34`
 
 ## Değişiklik Notları
 
-- Bordro Kayıt İşlemleri ekranında seçili personelin tüm bordro dönemleri ve geçmişi tablosundan tekli/çoklu dönem silme (hesaplaması varsa pasifleştirme) ve sağ tık menüsü eklendi
-- Program genelindeki tüm tablolarda en son eklenen kaydın en son satır ve sıra numarasını alması için artan (ASC) sıralama standardına geçildi
-- Hesaplama arşivi mükerrer tespiti, sürüm iptal bağlantısı ve yardımcı hesaplama geçmiş tabloları artan sıralamaya uyumlu hale getirildi
-- Artan (ASC) tablo sıralaması kuralı proje kurallarına ve regresyon test paketine kalıcı olarak işlendi
+- Kalıcı çalışma yılı (working_year / şema v16): Farklı dönemli kayıtlar aktif çalışma yılına kaydedilir, hesaplamalar dönem yılının 1. Veri parametreleriyle yapılır
+- Yıl bazlı 1'den başlayan sıra numarası: Borç Dosya Takip ve Tebligat sıra numaraları her yeni çalışma yılında 1'den başlar; silme sonrası otomatik ardışık güncellenir
+- Yeni yıl manuel parametre politikası: + Yeni Yıl açıldığında vergi dilimleri, istisnalar, engellilik ve katsayılar önceki yıldan kopyalanmaz; yardımcı hesaplamalarda eksik yılda eski katsayıya sessiz fallback engellendi
+- Excel/KBS aktarımda eski çalışma yılında kayıtlı bordro için büyük ve koyu harfli güncelleme/iptal onayı eklendi
+- Tebligat: Tebliğ Çıkaran Birim Kurum Bilgileri'nden otomatik dolar, İl/Kaymakamlık boşsa kayıt uyarısı verir ve PDF/Excel'de noktalı resmi şablon kullanılır
+- UAT düzeltmeleri: EK-1 sıfır/eksik vergi doğrulama hatası, 7 nolu raporda borç nedeni filtresi, doğrudan Takip'e Aktar working_year uyumu, aktif yıl varsayılan tarihleri, Sütunlar seçicisi ve kaydedilmemiş değişiklik koruması

@@ -1,17 +1,19 @@
 {
   "app_name": "Maaş İade ve Borç Hesaplama Programı",
-  "version": "2.2.6",
+  "version": "2.2.7",
   "release_date": "2026-12-22",
   "mandatory": false,
-  "download_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/download/v2.2.6/Maas_Iade_Programi.exe",
-  "release_page_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.2.6",
+  "download_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/download/v2.2.7/Maas_Iade_Programi.exe",
+  "release_page_url": "https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.2.7",
   "file_name": "Maas_Iade_Programi.exe",
-  "file_size": 65962219,
-  "sha256": "f59024f1b7992911814109af72f69a99075e96332c9d9a0a7361df7a6e0087d2",
+  "file_size": 65989098,
+  "sha256": "4dc4865954a268be6861c7451cd977dd86073782ad4867a6affa38311d09bc34",
   "changelog": [
-    "Bordro Kayıt İşlemleri ekranında seçili personelin tüm bordro dönemleri ve geçmişi tablosundan tekli/çoklu dönem silme (hesaplaması varsa pasifleştirme) ve sağ tık menüsü eklendi",
-    "Program genelindeki tüm tablolarda en son eklenen kaydın en son satır ve sıra numarasını alması için artan (ASC) sıralama standardına geçildi",
-    "Hesaplama arşivi mükerrer tespiti, sürüm iptal bağlantısı ve yardımcı hesaplama geçmiş tabloları artan sıralamaya uyumlu hale getirildi",
-    "Artan (ASC) tablo sıralaması kuralı proje kurallarına ve regresyon test paketine kalıcı olarak işlendi"
+    "Kalıcı çalışma yılı (working_year / şema v16): Farklı dönemli kayıtlar aktif çalışma yılına kaydedilir, hesaplamalar dönem yılının 1. Veri parametreleriyle yapılır",
+    "Yıl bazlı 1'den başlayan sıra numarası: Borç Dosya Takip ve Tebligat sıra numaraları her yeni çalışma yılında 1'den başlar; silme sonrası otomatik ardışık güncellenir",
+    "Yeni yıl manuel parametre politikası: + Yeni Yıl açıldığında vergi dilimleri, istisnalar, engellilik ve katsayılar önceki yıldan kopyalanmaz; yardımcı hesaplamalarda eksik yılda eski katsayıya sessiz fallback engellendi",
+    "Excel/KBS aktarımda eski çalışma yılında kayıtlı bordro için büyük ve koyu harfli güncelleme/iptal onayı eklendi",
+    "Tebligat: Tebliğ Çıkaran Birim Kurum Bilgileri'nden otomatik dolar, İl/Kaymakamlık boşsa kayıt uyarısı verir ve PDF/Excel'de noktalı resmi şablon kullanılır",
+    "UAT düzeltmeleri: EK-1 sıfır/eksik vergi doğrulama hatası, 7 nolu raporda borç nedeni filtresi, doğrudan Takip'e Aktar working_year uyumu, aktif yıl varsayılan tarihleri, Sütunlar seçicisi ve kaydedilmemiş değişiklik koruması"
   ]
 }
