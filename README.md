@@ -4,18 +4,16 @@ Bu depo yalnızca uygulamanın **herkese açık sürüm bildirimlerini (`version
 
 > Uygulamanın kaynak kodları gizli (Private) depoda tutulmaktadır.
 
-## Güncel Sürüm: `v2.2.5` (2026-12-21)
+## Güncel Sürüm: `v2.2.6` (2026-12-22)
 
-- **İndirme:** [Son Sürümü İndir (v2.2.5)](https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.2.5)
+- **İndirme:** [Son Sürümü İndir (v2.2.6)](https://github.com/burhannecare57-dev/maas-iade-programi-updates/releases/tag/v2.2.6)
 - **Dosya Adı:** `Maas_Iade_Programi.exe`
-- **Dosya Boyutu:** `62.90 MB`
-- **SHA-256:** `a3e564ff5609ef7071b2c8de692ceaf95396cbe8005c22545b96c3dfcc5ddd86`
+- **Dosya Boyutu:** `62.91 MB`
+- **SHA-256:** `f59024f1b7992911814109af72f69a99075e96332c9d9a0a7361df7a6e0087d2`
 
 ## Değişiklik Notları
 
-- Maaş Hesabı sekmesinde Personel/Bordro Kaydı açılır listesine Türkçe karakter duyarsız canlı yazarak filtreleme ve T.C.K.N. araması eklendi
-- Bordro Kayıt, Veri ve Tebligat tablolarında checkbox işaretlemeden tek/çoklu satır seçip silme, donmuş sütun algılama ve kaydedilmemiş yeni satır kaldırma desteği eklendi
-- Excel/KBS veri aktarımında silinen kaydın yeniden aktarımı, mevcut aktif kaydın mükerrer açmadan güncellenmesi ve ön izleme/aktarım aşamasında çalışma yılı farkı uyarısı eklendi
-- Yardımcı hesaplama sekmelerinde 0,00 TL Takip'e Aktar koruması, Kayıtlı Geçmiş düğmesi standardizasyonu, Tazminat etiket düzenlemesi ve uygulama genelinde tutarlı uyarı/hata mesajları sağlandı
-- Borç Dosya Takip listesi artan sıra numarası (1, 2, 3...) düzenine geçirildi
-- Uygulama genelinde arayüz ve arka katmanda (ApplicationController) merkezi rol/yetki güvenlik kalkanı tamamlanarak İzleyici (salt okunur) kullanıcıların veritabanına yazması engellendi
+- Bordro Kayıt İşlemleri ekranında seçili personelin tüm bordro dönemleri ve geçmişi tablosundan tekli/çoklu dönem silme (hesaplaması varsa pasifleştirme) ve sağ tık menüsü eklendi
+- Program genelindeki tüm tablolarda en son eklenen kaydın en son satır ve sıra numarasını alması için artan (ASC) sıralama standardına geçildi
+- Hesaplama arşivi mükerrer tespiti, sürüm iptal bağlantısı ve yardımcı hesaplama geçmiş tabloları artan sıralamaya uyumlu hale getirildi
+- Artan (ASC) tablo sıralaması kuralı proje kurallarına ve regresyon test paketine kalıcı olarak işlendi
